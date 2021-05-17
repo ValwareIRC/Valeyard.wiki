@@ -13,7 +13,7 @@ If you would like to see a small example module utilising some of the features, 
 
 <br><br><br>
 
-Index:
+## Index:
 
 - [Hooks](https://github.com/ValwareIRC/Valeyard/wiki/Hooks)
 - Anope
