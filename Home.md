@@ -16,6 +16,7 @@ If you would like to see a small example module utilising some of the features, 
 ## Index:
 
 - [Hooks](https://github.com/ValwareIRC/Valeyard/wiki/Hooks)
+- [Configuration](https://github.com/ValwareIRC/Valeyard/wiki/Configuration)
 - Anope
 - UnrealIRCd
 - WordPress
