@@ -1,9 +1,16 @@
 ## Setup for UNIX machines
 
-Dependencies:
+### Dependencies:
 
+For teh bare bot
 - `php-cli` (installed with PHP)
+
+For SQL shiet
 - `php-mysql`
+- an SQLdb to connect to (locally or remotely)
+
+
+If you don't have an SQL server installed, [check out this tutorial](https://www.w3schools.in/mysql/setup/)
 
 
 
