@@ -33,6 +33,7 @@ Examples of information that commonly gets passed in hooks
 - 'hostmask' - The hostmask
 - 'dest' - Where it was sent (usually either $me or a channel)
 - 'parc' - the entire command params they sent
+- 'mtags' - the message-tags that were sent along 
 
 <br><br>
 
