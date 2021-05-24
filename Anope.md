@@ -27,3 +27,156 @@ Doesn't really matter where you add it, **however if you do add it at the bottom
 (Re)start your bot!
 
 
+## Functions and identifiers
+
+
+### `IsAnopeUser($nick)`
+This will check Anope's tables if the user is registered. This does NOT check if the user is online.
+
+It will return `true` or `false`
+<br><br>
+### `IsOnline($nick)`
+This will check Anope's tables if the user is online.
+
+It will return `true` or `false.
+<br><br>
+### `NsInfo($nick,$search)`
+This will let you search by column where $search = column for information related to a users current session.
+
+Example:
+
+`echo NsInfo("Valware","ident");`
+
+The above would, at least on my network, return `~val`
+
+If none is found, `false` is returned.
+
+Please see Anope's SQL tables for available columns.
+<br><br>
+### `IsAjoinEntry($nick,$chan)`
+This will return `true` or `false` depending on if the $chan is in $nick's NickServ AJOIN list.
+<br><br>
+### `AddAjoinEntry($nick,$chan)`
+
+This will return `1` if the operation completed successfully, or an error.
+
+Example:
+
+`if (($result = AddAjoinEntry($nick,$chan)) !== 1){ echo $error; }
+<br><br>
+### `DelAjoinEntry($nick,$chan)`
+
+This will return `1` if the operation completed successfully, or an error.
+<br><br>
+### `IsAnopeChan($chan)`
+
+This will return `true` or `false` depending on if the $chan is registered with ChanServ.
+<br><br>
+### `IsChan($chan)`
+
+This will return `true` or `false` depending on if the $chan exists.
+<br><br>
+### `Nick2ID($nick)`
+
+This will convert a users nick to their unique ID in the SQL table.
+
+Else it will return `false`
+
+<br><br>
+### `ID2Nick($id)`
+
+This will convert a users unique ID in the SQL table to their nick.
+
+Else it will return `false`
+
+<br><br>
+### `Chan2ID($chan)`
+
+This will convert a channel to it's unique ID in the SQL table.
+
+Else it will return `false`
+
+<br><br>
+### `ID2Chan($id)`
+
+This will convert a channel's unique ID in the SQL table to its channel name.
+
+Else it will return `false`
+<br><br>
+### `IsOn($nick,$chan)`
+
+Returns `true` if $nick is currently on $chan.
+
+Else it will return `false`
+<br><br>
+### `hostname($nick)`
+
+Returns the hostname of $nick.
+
+Else it will return `false`
+<br><br>
+### `ident($nick)`
+
+Returns the ident of $nick.
+
+Else it will return `false`
+<br><br>
+### `gecos($nick)`
+
+Returns the GECOS/realname of a $nick.
+
+Else it will return `false`
+<br><br>
+### `account($nick)`
+
+Returns the logged in account of a $nick.
+
+Else it will return `false`
+<br><br>
+### `isaway($nick)`
+
+Returns `true` if $nick is marked as away.
+
+Else it will return `false`
+<br><br>
+### `awaymsg($nick)`
+
+Returns $nick's AWAY message if $nick is set AWAY.
+
+Else it will return `false`
+<br><br>
+### `userip($nick)`
+
+Returns a users IP address if they are online.
+
+Else it will return `false`
+<br><br>
+### `usermode($nick)`
+
+Returns a users usermodes if they are online.
+
+Else it will return `false`
+<br><br>
+### `UUID($nick)`
+
+Returns the UUID of $nick if they are online.
+
+Else it will return `false`
+<br><br>
+### `ctcpversion($nick)`
+
+Returns the CTCP VERSION response asked for by StatServ if $nick is online.
+
+Else it will return `false`
+<br><br>
+### `hostmask($nick)`
+
+Returns a userhost in `nick!ident@hostname` format if $nick is online.
+
+Else it will return `false`
+<br><br>
+### `fullhost($nick)`
+
+Suggested by Koragg. Returns userhost in `nick!ident@hostname#realname` format if $nick is online.
+
+Else it will return `false`
