@@ -11,6 +11,7 @@ If you don't have an SQL database setup, please [check out the dependencies list
 ### Setup:
 
 Taking from earlier note our prefix, open up gateway.config.php using your favourite editor. I'll use `nano` here.
+
 `$ nano gateway.config.php`
 
 Now you'll want to add in a line for Valeyard to know your Anope table prefix from earlier, so it knows where to read information from.
