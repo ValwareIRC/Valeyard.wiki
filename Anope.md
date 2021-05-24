@@ -16,6 +16,7 @@ Taking from earlier note our prefix, open up gateway.config.php using your favou
 
 Now you'll want to add in a line for Valeyard to know your Anope table prefix from earlier, so it knows where to read information from.
 For example, if you went with `anope_`, your line here would be:
+
 `"anopetable" => "anope_",`
 
 Doesn't really matter where you add it, **however if you do add it at the bottom, be careful to take note to add a comma at the end of the previous line so as not to mess up the array**
