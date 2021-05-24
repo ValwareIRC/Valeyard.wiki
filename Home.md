@@ -3,6 +3,7 @@
 <br>
 
 _**About**_
+
 Valeyard is an experimental IRC bot written in PHP, designed to be modular with a variety of hooks to choose from. You can write your own modules for Gateway using these hooks.
 
 It’s coded with mIRC Scripting Language in mind, in an effort to make it easier to bring module-coding to developers and to make learning the API easier.
