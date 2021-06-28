@@ -96,7 +96,7 @@ The database we use (we use a single database for everything)
 Either one of
 - `server`, where it will join all channels listed in the `/LIST` output.
 - `chanserv`, where it will ask ChanServ what rooms are registered and join those.
-- `sql', checks with Anope's SQL table 'chans' and joins them.
+- `sql`, checks with Anope's SQL table 'chans' and joins them.
 
 <br><br>
 
