@@ -88,6 +88,9 @@ If you are already running a screen and need to get back into it, you can resume
 `$ screen -r`
 
 
+If you accidentally lost connection whilst in the screen, just type this:
+
+`$ screen -D -r`
 
 
 Once inside the screen, you simply need to type the following to execute the bot;
